@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<title>Tech Care Dashboard</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;800&display=swap" rel="stylesheet">
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+</head>
+
+<body>
+
+<header class="topbar">
+
+<div class="logo">
+<img src="assets/TestLogo.svg" alt="">
+</div>
+
+<nav class="menu">
+
+<a class="menu-item">Overview</a>
+<a class="menu-item active">Patients</a>
+<a class="menu-item">Schedule</a>
+<a class="menu-item">Message</a>
+<a class="menu-item">Transactions</a>
+
+</nav>
+
+</header>
+
+
+<div class="dashboard">
+
+<!-- PATIENT SIDEBAR -->
+
+<aside class="patients">
+
+<h3>Patients</h3>
+
+<ul id="patientList"></ul>
+
+</aside>
+
+
+<!-- MAIN CONTENT -->
+
+<main class="content">
+
+<section class="card">
+
+<div class="card-header">
+
+<h3>Diagnosis History</h3>
+
+<select>
+<option>Last 6 months</option>
+</select>
+
+</div>
+
+<canvas id="bpChart"></canvas>
+
+<div class="vitals">
+
+<div class="vital-card">
+
+<img src="assets/respiratory rate.svg">
+
+<h4>Respiratory Rate</h4>
+
+<p id="resp">--</p>
+
+<span id="respLevel"></span>
+
+</div>
+
+
+<div class="vital-card">
+
+<img src="assets/temperature.svg">
+
+<h4>Temperature</h4>
+
+<p id="temp">--</p>
+
+<span id="tempLevel"></span>
+
+</div>
+
+
+<div class="vital-card">
+
+<img src="assets/HeartBPM.svg">
+
+<h4>Heart Rate</h4>
+
+<p id="heart">--</p>
+
+<span id="heartLevel"></span>
+
+</div>
+
+</div>
+
+</section>
+
+
+<section class="card">
+
+<h3>Diagnostic List</h3>
+
+<table>
+
+<thead>
+
+<tr>
+<th>Problem</th>
+<th>Description</th>
+<th>Status</th>
+</tr>
+
+</thead>
+
+<tbody id="diagnosticTable"></tbody>
+
+</table>
+
+</section>
+
+</main>
+
+
+<!-- PROFILE PANEL -->
+
+<aside class="profile">
+
+<img id="profileImg" class="avatar">
+
+<h2 id="name"></h2>
+
+<div class="profile-info">
+
+<p><b>DOB:</b> <span id="dob"></span></p>
+
+<p><b>Gender:</b> <span id="gender"></span></p>
+
+<p><b>Phone:</b> <span id="phone"></span></p>
+
+<p><b>Emergency:</b> <span id="emergency"></span></p>
+
+<p><b>Insurance:</b> <span id="insurance"></span></p>
+
+</div>
+
+
+<h3>Lab Results</h3>
+
+<ul id="labResults"></ul>
+
+</aside>
+
+
+</div>
+
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
